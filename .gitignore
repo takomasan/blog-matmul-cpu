@@ -1,0 +1,11 @@
+# Build outputs and local caches
+/build/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Experiment records and other generated logs and profiler bundles
+/experiments/
+*.log
+*.trace/
