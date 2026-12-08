@@ -2,7 +2,7 @@
 
 このプロジェクトは、OpenAIのCodexを用いて作成しました。
 
-記事「cpu-matmul」の3.1〜3.5に対応する、C、Apple Clang、Arm NEONを用いた実験用コードです。
+記事「[cpu-matmul](https://takomasan.github.io/ja/cpu-matmul/)」の3.1〜3.5に対応する、C、Apple Clang、Arm NEONを用いた実験用コードです。
 
 すべての実装で、単精度浮動小数点数（`float`）を用い、行優先（row-major）形式の行列積 `C = A * B` を計算します。計算は単一スレッドで行い、BLAS、Accelerate、OpenMPは使用しません。また、転置、パッキング、プリフェッチ、行列サイズに応じた実装の自動切り替えも行いません。
 
